@@ -1,0 +1,26 @@
+name: Ask for an app
+description: An app you would like here, for someone to add.
+labels: [app request]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: The app
+      description: Its name and its website.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What you would use it for
+    validations:
+      required: false
+  - type: checkboxes
+    id: free
+    attributes:
+      label: Before you ask
+      options:
+        - label: It is free to use, and its project publishes a container image.
+          required: true
+        - label: It is not in the JhyalOS store already.
+          required: true

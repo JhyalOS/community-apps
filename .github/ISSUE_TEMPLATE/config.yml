@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A problem with JhyalOS itself
+    url: https://github.com/JhyalOS/JhyalOS/issues/new/choose
+    about: Anything that is not about one of the apps here.
+  - name: A security problem
+    url: https://github.com/JhyalOS/JhyalOS/security/advisories/new
+    about: Anything that could be used against other people's NAS. This stays private until it is fixed.

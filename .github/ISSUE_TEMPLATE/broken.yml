@@ -1,0 +1,23 @@
+name: An app here does not work
+description: One of the community apps fails to install, start or open.
+labels: [broken]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: The app's id
+      description: Its folder name here, such as my-app.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, and what the NAS said. The app's log, from its page in Apps, helps.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: JhyalOS version
+      description: If you know it.
